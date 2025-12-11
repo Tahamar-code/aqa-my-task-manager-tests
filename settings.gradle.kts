@@ -1,0 +1,1 @@
+rootProject.name = "aqa-my-task-manager-tests"
